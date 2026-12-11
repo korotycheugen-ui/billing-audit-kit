@@ -1,0 +1,33 @@
+customer_id,name,email,crm_opportunity_id
+cus_1000,Northwind Media,billing@northwindmedia.com,00600000
+cus_1001,Blue Harbor Studios,billing@blueharborstudios.com,00600001
+cus_1002,Kite Learning,billing@kitelearning.com,00600002
+cus_1003,Vantage Dubbing,billing@vantagedubbing.com,00600003
+cus_1004,Orbit Games,billing@orbitgames.com,00600004
+cus_1005,Lumen Health,billing@lumenhealth.com,00600005
+cus_1006,Atlas Publishing,billing@atlaspublishing.com,00600006
+cus_1007,Riverstone Bank,billing@riverstonebank.com,00600007
+cus_1008,Nimbus Telecom,billing@nimbustelecom.com,00600008
+cus_1009,Polar Podcasts,billing@polarpodcasts.com,00600009
+cus_1010,Crescent Edu,billing@crescentedu.com,00600010
+cus_1011,Summit Retail,billing@summitretail.com,00600011
+cus_1012,Helix Biotech,billing@helixbiotech.com,00600012
+cus_1013,Quartz Legal,billing@quartzlegal.com,00600013
+cus_1014,Aurora Travel,billing@auroratravel.com,00600014
+cus_1015,Granite Insurance,billing@graniteinsurance.com,00600015
+cus_1016,Echo Audiobooks,billing@echoaudiobooks.com,00600016
+cus_1017,Pixel Forge,billing@pixelforge.com,00600017
+cus_1018,Meridian News,billing@meridiannews.com,00600018
+cus_1019,Tandem Support,billing@tandemsupport.com,00600019
+cus_1020,Cobalt Logistics,billing@cobaltlogistics.com,00600020
+cus_1021,Sierra Voice,billing@sierravoice.com,00600021
+cus_1022,Juniper Apps,billing@juniperapps.com,00600022
+cus_1023,Falcon Sports,billing@falconsports.com,00600023
+cus_1024,Willow Care,billing@willowcare.com,00600024
+cus_1025,Beacon Ads,billing@beaconads.com,00600025
+cus_1026,Copper Films,billing@copperfilms.com,00600026
+cus_1027,Delta Learning,billing@deltalearning.com,00600027
+cus_1028,Ember Radio,billing@emberradio.com,00600028
+cus_1029,Fjord Software,billing@fjordsoftware.com,00600029
+cus_9001,Test Account (QA),qa@internal.test,
+cus_9002,Falcon Sports Ltd,billing@falconsports.com,00600023

@@ -1,0 +1,4 @@
+data_stripe/
+reports_stripe/
+__pycache__/
+.env

@@ -1,0 +1,15 @@
+check,severity,account,deal_id,stripe_ref,detail,monthly_impact_usd
+SEATS_MISMATCH,high,Lumen Health,00600005,sub_2005,"Contract 15 seats, Stripe 10",5940.0
+CHURNED_STILL_BILLING,high,Cobalt Logistics,00600020,sub_2020,Contract ended 2026-10-31 but sub_2020 is active,3366.0
+DUPLICATE_CUSTOMER,high,Falcon Sports,00600023,"cus_1023, cus_9002","2 Stripe customers share billing@falconsports.com: cus_1023, cus_9002",2640.0
+PRICE_MISMATCH,high,Summit Retail,00600011,sub_2011,"Contract $5000/seat, Stripe $4400/seat",1800.0
+NOT_PROVISIONED,high,Vantage Dubbing,00600003,,Closed-won deal has no active subscription,1320.0
+GHOST_SUBSCRIPTION,high,Test Account (QA),,sub_9001,Active subscription with no CRM deal,330.0
+NOT_PROVISIONED,high,Copper Films,00600026,,Closed-won deal has no active subscription,99.0
+DISCOUNT_MISMATCH,high,Nimbus Telecom,00600008,sub_2008,"Contract 15% off, Stripe coupon 25%",33.0
+ORPHANED_INVOICE,medium,Copper Films,,in_3261,Open invoice in_3261 ($1188.0) on canceled sub_2026,1188.0
+ORPHANED_INVOICE,medium,Copper Films,,in_9003,Open invoice in_9003 ($990.0) on canceled sub_2026,990.0
+ORPHANED_INVOICE,medium,Delta Learning,,in_9004,Open invoice in_9004 ($450.0) has no subscription,450.0
+INTERVAL_MISMATCH,medium,Aurora Travel,00600014,sub_2014,"Contract billed per year, Stripe per month",0
+TRIAL_MISMATCH,medium,Pixel Forge,00600017,sub_2017,"Contract trial 0d, Stripe trial 30d",0
+START_DATE_DRIFT,low,Fjord Software,00600029,sub_2029,"Contract start 2026-03-23, Stripe start 2026-03-02 (21 days)",0
